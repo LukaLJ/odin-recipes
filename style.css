@@ -1,31 +1,54 @@
 h1{
     box-sizing: border-box;
     width: auto;
-    background-color: rgb(165, 28, 28);
-    color:rgb(37, 26, 26);
+    background-color: rgb(206, 73, 55);
+    color:rgb(0, 0, 0);
     text-align: center;
     font-family: 'Times New Roman', serif, sans-serif;
     margin: 0px;
-    border-bottom: 10px solid black;
+    border-bottom: 5px solid black;
     padding: 10px 0px 10px 0px;
 
 }
 
 body{
     background: #bdb9b9;
+    margin:auto;
 }
 
 .recipe-selector{
     box-sizing: border-box;
-    display: flex;
-    background-color: yellow;
-    width: 400px;
-
+    display: inline-block;
+    width: auto;
 }
 
 .item{
-    display:inline-block;
-    margin: 10px 10px;
+    width:auto;
+    height:auto;
+    display: inline-block;
+    margin: 0px auto;
+    padding: 10px 5px;
     box-sizing: border-box;
-    background-color: aqua;
+    background-color: rgb(173, 146, 132);
+    border: solid black 2px;
+    border-radius: 5%;
+}
+
+.instructions{
+    width:auto;
+    height:auto;
+    display: block;
+    margin: 0px auto;
+    padding: 10px 5px;
+    box-sizing: border-box;
+    background-color: rgb(235, 213, 217);
+}
+
+.buttonbanner{
+    box-sizing: border-box;
+    background-color: rgb(235, 213, 217);
+    text-align: center;
+    padding: 0;
+    height: auto;
+    border-left: 10px dotted #bdb9b9;
 }
