@@ -1,4 +1,4 @@
-h1{
+.banner{
     box-sizing: border-box;
     width: auto;
     background-color: rgb(206, 73, 55);
@@ -34,6 +34,16 @@ body{
     border-radius: 5%;
 }
 
+#home{
+    display: inline-block;
+    width:auto;
+    height:auto;
+    padding: 10px 5px;
+    background-color: rgb(161, 156, 153);
+    margin: 5px;
+    border: dotted  5px rgb(235, 213, 217);
+}
+
 .instructions{
     width:auto;
     height:auto;
@@ -51,4 +61,34 @@ body{
     padding: 0;
     height: auto;
     border-left: 10px dotted #bdb9b9;
+}
+
+.page{
+    box-sizing: border-box;
+    background-color: rgb(235, 213, 217);
+    padding-left: 2%;
+    height: auto;
+    border-left: 10px dotted #bdb9b9;
+    padding-bottom:50px;
+}
+
+#img{
+    display: block;
+    margin: auto;
+}
+
+.title{
+    text-align: center;
+    font-weight: 700;
+    margin:auto;
+    margin-bottom: 10px;
+}
+
+#ul{
+    border-bottom: black solid 1px;
+}
+
+#credits{
+    text-align: center;
+    font-size: 12px;
 }
